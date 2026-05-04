@@ -1,0 +1,6 @@
+siva tharun,10,Lost
+sathwik,10,Lost
+poorna,50,Survivor
+manjula,190,King
+sathwik reddy,30,Lost
+siva tharun,120,King

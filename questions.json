@@ -1,0 +1,17 @@
+{
+  "easy": [
+    {"q": "What is the output of print(2 + 3)?", "options": ["23", "5", "Error"], "ans": "5"},
+    {"q": "Which keyword is used to define a function?", "options": ["func", "def", "function"], "ans": "def"},
+    {"q": "Which data type stores text?", "options": ["int", "str", "bool"], "ans": "str"}
+  ],
+  "medium": [
+    {"q": "What is len('Python')?", "options": ["5", "6", "7"], "ans": "6"},
+    {"q": "Which is mutable?", "options": ["tuple", "list", "string"], "ans": "list"},
+    {"q": "What does break do?", "options": ["Stops loop", "Skips", "Ends program"], "ans": "Stops loop"}
+  ],
+  "hard": [
+    {"q": "Output of list(range(3))?", "options": ["[1,2,3]", "[0,1,2]", "[0,1,2,3]"], "ans": "[0,1,2]"},
+    {"q": "Exception handling keyword?", "options": ["try-except", "if", "loop"], "ans": "try-except"},
+    {"q": "Output of 'a'*3?", "options": ["aaa", "a3", "Error"], "ans": "aaa"}
+  ]
+}
